@@ -1,7 +1,5 @@
 W3C
 
-# Verifiable Credentials Working Group Telco	03 May 2023
-
 Attendees
 Present
 andres, awhitehead, brent, dlongley, dmitriz, dwaite, gabe, gnatran, hsano, ivan, jandrieu, kristina, mccown, mirceanistor, oliver, orie, pauld, PDL_ASU, Przemek, selfissued, shigeya, tallted, will
