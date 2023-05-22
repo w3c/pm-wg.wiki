@@ -32,7 +32,7 @@ brent: agenda for today
 … any other topics folks have for today?
 … intros?
 
-Work Item status updates/PRs
+## Work Item status updates/PRs
 brent: work item status updates and PRs
 … we will move into proposal first
 
@@ -44,7 +44,7 @@ orie: i do not, we should construct
 … we have adopted work item called VC Data Integrity BBS
 … will share link
 
-<Orie> [w3c/vc-di-bbs](https://github.com/w3c/vc-di-bbs)
+> Orie: [w3c/vc-di-bbs](https://github.com/w3c/vc-di-bbs)
 
 orie: had several rounds of cleanup since adopted
 … and issue grooming
@@ -113,7 +113,7 @@ ivan: was referring to editor's draft. want to have it done before the AC meetin
 
 orie: yes
 
-Work Item status updates/PRs
+## Work Item status updates/PRs
 brent: brief status update on each work items
 … most attention today on backlog of PRs in VCDM
 … just had an FPWD on bbs.
@@ -122,7 +122,7 @@ brent: brief status update on each work items
 orie: open PR that has a full pass on. covers substantial amount of updates
 … is it ok to merge the PR before running through doc checker?
 
-[w3c/vc-di-bbs#86](https://github.com/w3c/vc-di-bbs/pull/86)
+### [w3c/vc-di-bbs#86](https://github.com/w3c/vc-di-bbs/pull/86)
 orie: i want to direct attention to PR. a lot of stale content in the PR.
 … should be advantageous to merge it
 
