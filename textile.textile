@@ -1,0 +1,12 @@
+15:06:19 <ivan> present+ will
+15:06:32 <ivan> present+ gnatran
+15:06:48 <will> will has joined #vcwg
+15:06:51 <oliver> ... we will move into proposal first
+15:06:53 <brent> Topic: FPWD Proposal
+15:07:04 <oliver> ... Orie, do you have text for proposal?
+15:07:11 <oliver> orie: i do not, we should construct
+15:07:15 <oliver> ... but can do intro
+15:07:30 <greg_natran> greg_natran has joined #vcwg
+15:07:34 <oliver> ... we have adopted work item called VC Data Integrity BBS
+15:07:37 <oliver> ... will share link
+15:07:44 <Orie> See draft on https://github.com/w3c/vc-di-bbs
