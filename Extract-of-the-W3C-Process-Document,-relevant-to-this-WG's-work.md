@@ -32,7 +32,7 @@ This document distinguishes the following 5 classes of changes to a document. Th
 
 […]
 
-## [6.2.4. Errata Management](https://www.w3.org/2023/Process-20230612/#errata)
+## [§ 6.2.4. Errata Management](https://www.w3.org/2023/Process-20230612/#errata)
 
 Tracking errors is an important part of a Working Group's ongoing care of a technical report; for this reason, the scope of a Working Group charter generally allows time for work after publication of a Recommendation. In this Process Document, the term “erratum” (plural “errata”) refers to any error that can be resolved by one or more changes in classes 1-3 of section § 6.2.3 Classes of Changes.
 
