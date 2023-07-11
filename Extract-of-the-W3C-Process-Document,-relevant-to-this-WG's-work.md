@@ -3,19 +3,19 @@
 
 This document distinguishes the following 5 classes of changes to a document. The first two classes of change are considered **editorial changes**, the next two **substantive changes**, and the last one registry changes.
 
-1. **No changes to text content**
+1. [**No changes to text content**](https://www.w3.org/2023/Process-20230612/#class-1)
 
     These changes include fixing broken links, style sheets, or invalid markup.
 
-2. **Changes that do not functionally affect interpretation of the document**
+2. [**Changes that do not functionally affect interpretation of the document**](https://www.w3.org/2023/Process-20230612/#class-2)
 
-    For Recommendation-track technical reports specifically, this constitutes changes that do not affect conformance, i.e. changes that reasonable implementers would not interpret as changing architectural or interoperability requirements or their implementation. Changes which resolve ambiguities in the specification are considered to change (by clarification) the implementation requirements and do not fall into this class.
+    For Recommendation-track technical reports specifically, this constitutes changes that do not affect conformance, i.e. changes that reasonable implementers would not interpret as changing architectural or interoperability requirements or their implementation. Changes which resolve ambiguities in the specification are considered to change (by clarification) the implementation requirements do not fall into this class.
 
     Examples of changes in this class include correcting non-normative examples which clearly conflict with normative requirements, clarifying informative use cases or other non-normative text, fixing typos or grammatical errors where the change does not change requirements.
 
     If there is any doubt or disagreement as to whether a change functionally affects interpretation, that change does not fall into this class.
 
-3. **Other changes that do not add new features**
+3. [**Other changes that do not add new features**](https://www.w3.org/2023/Process-20230612/#class-3)
 
     For Recommendation-track documents, these changes may affect conformance to the specification. A change that affects conformance is one that:
 
@@ -23,7 +23,7 @@ This document distinguishes the following 5 classes of changes to a document. Th
     - makes non-conforming data, processors, or other agents become conforming, or
     - clears up an ambiguity or under-specified part of the specification in such a way that data, a processor, or an agent whose conformance was once unclear becomes clearly either conforming or non-conforming.
 
-4. **New features**
+4. [**New features**](https://www.w3.org/2023/Process-20230612/#class-4)
 
     Changes that add new functionality, such as new elements, new APIs, new rules, etc.
 
