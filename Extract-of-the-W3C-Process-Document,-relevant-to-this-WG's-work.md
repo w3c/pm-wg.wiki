@@ -1,7 +1,7 @@
 
 ### [§ 6.2.3. Classes of Changes](https://www.w3.org/2023/Process-20230612/#revised-rec-features)
 
-This document distinguishes the following 5 classes of changes to a document. The first two classes of change are considered **editorial changes**, the next two **substantive changes**, and the last one registry changes.
+This document distinguishes the following 5 classes of changes to a document. The first two classes of change are considered **editorial changes**, the next two **substantive changes**, and the last one registry changes [not reproduced here].
 
 1. [**No changes to text content**](https://www.w3.org/2023/Process-20230612/#class-1)
 
