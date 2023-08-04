@@ -72,11 +72,3 @@ Alternatively, a Working Group may incorporate the changes and publish as a Work
 New features (see class 4 changes) may be incorporated into a Recommendation explicitly identified as allowing new features using [candidate additions](https://www.w3.org/2023/Process-20230612/#candidate-addition). A [candidate addition](https://www.w3.org/2023/Process-20230612/#candidate-addition) can be made normative and be folded into the main text of the Recommendation using the same process as for [candidate amendments](https://www.w3.org/2023/Process-20230612/#candidate-amendment), as detailed in § 6.3.11.3 Revising a Recommendation: Substantive Changes.
 
 […]
-
----
-
-Transition steps:
-
-- Publishing an existing Recommendation with editorial changes: see https://www.w3.org/Guide/transitions2015?profile=REC&rec=editorial
-- Publishing a Recommendation with candidate corrections (substantive changes): https://www.w3.org/Guide/transitions2015?profile=REC&rec=candidate-corrections
-- Publishing a Recommendation with proposed additions (new features): https://www.w3.org/Guide/transitions2015?profile=REC&rec=proposed-additions
