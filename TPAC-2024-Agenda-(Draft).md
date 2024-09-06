@@ -13,8 +13,8 @@
 		- https://www.w3.org/TR/annotation-protocol/
 		- https://www.w3.org/TR/annotation-model/
 		- https://www.w3.org/TR/annotation-vocab/
-	- https://w3c.github.io/wpub-ann/
-	- https://www.w3.org/TR/selectors-states/
+	        - https://w3c.github.io/wpub-ann/
+	        - https://www.w3.org/TR/selectors-states/
 
 - 12:30 - 13:30 PDT / 19:30 - 20:30 UTC / 04:30 - 05:30 JST: Lunch Break
 
