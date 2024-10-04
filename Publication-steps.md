@@ -11,7 +11,7 @@ In all cases, the publication itself has to go through the staff contact install
 
 ### [Class 1](https://www.w3.org/2023/Process-20230612/#class-1) & [Class 2](https://www.w3.org/2023/Process-20230612/#class-2) changes
 
-The WG has the right to publish such updates on its own decision, see formal [transition steps](https://www.w3.org/Guide/transitions2015?profile=REC&rec=editorial). Editorially, the document is published in its final version.
+The WG has the right to publish such updates on its own decision, see formal [transition steps](https://www.w3.org/Guide/transitions?profile=REC&rec=editorial). Editorially, the document is published in its final version.
   
 ### [Class 3](https://www.w3.org/2023/Process-20230612/#class-3) changes
 
